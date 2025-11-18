@@ -1,12 +1,12 @@
 # Chiffrement de Vigenère et Analyse de Kasiski
 
-## 📝 Description
+## Description
 
 Ce projet implémente le chiffrement de Vigenère ainsi qu'une analyse de Kasiski pour la cryptanalyse. Il propose une interface utilisateur interactive en ligne de commande avec des menus colorés et une gestion intuitive des entrées.
 
 ![Capture d'écran du menu principal](imagesREADME/menu.png)
 
-## 🚀 Fonctionnalités
+## Fonctionnalités
 
 ### 1. Chiffrement de Vigenère
 
@@ -40,7 +40,7 @@ Ce projet implémente le chiffrement de Vigenère ainsi qu'une analyse de Kasisk
 
 ![Capture d'écran du menu des règles](imagesREADME/regles.png)
 
-## 💻 Installation
+## Installation
 
 1. Clonez ce dépôt :
 ```bash
@@ -61,13 +61,13 @@ python main.py
 ```
 
 2. Utilisez les menus numérotés pour naviguer :
-   - 1️⃣ Chiffrement de Vigenère
-   - 2️⃣ Déchiffrement de Vigenère
-   - 3️⃣ Analyse de Kasiski
-   - 4️⃣ Règles et aide
-   - 5️⃣ Quitter
+   -  Chiffrement de Vigenère
+   -  Déchiffrement de Vigenère
+   -  Analyse de Kasiski
+   -  Règles et aide
+   -  Quitter
 
-## 🌟 Exemples
+## Exemples
 
 ### Exemple de Chiffrement
 
@@ -114,7 +114,7 @@ TP1/
 └── main.py
 ```
 
-## ⚙️ Configuration
+## Configuration
 
 Le programme utilise plusieurs éléments configurables :
 
@@ -122,7 +122,7 @@ Le programme utilise plusieurs éléments configurables :
 - Styles et couleurs (définis dans `style.py`)
 - Messages et règles (définis dans `regles.py`)
 
-## 🎨 Interface Utilisateur
+## Interface Utilisateur
 
 L'interface utilise un système de couleurs pour une meilleure lisibilité :
 
@@ -133,6 +133,6 @@ L'interface utilise un système de couleurs pour une meilleure lisibilité :
 - 🟡 Jaune : Informations
 - 🔵 Bleu : Invites de saisie
 
-## 📝 Développeurs
+## Développeurs
 
 Nina FRANCAIS \ Sébastien DABERT
